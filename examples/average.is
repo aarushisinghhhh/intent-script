@@ -1,0 +1,2 @@
+SET average TO (80 + 90) / 2
+PRINT average

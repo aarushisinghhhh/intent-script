@@ -1,0 +1,2 @@
+SET sum_result TO (10 + 20)
+PRINT sum_result

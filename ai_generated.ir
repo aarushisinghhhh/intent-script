@@ -1,0 +1,3 @@
+t1 = 10 + 20
+sum_result = t1
+PRINT sum_result

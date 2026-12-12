@@ -1,0 +1,16 @@
+age = 20
+t1 = 30
+t2 = 90
+result = 90
+PRINT 90
+t3 = TRUE
+IF_FALSE t3 GOTO L1
+PRINT 'Adult'
+GOTO L2
+LABEL L1
+PRINT 'Minor'
+LABEL L2
+t4 = 170
+t5 = 85.0
+average = 85.0
+PRINT 85.0

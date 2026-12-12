@@ -1,0 +1,16 @@
+
+SET attendance TO 70
+
+IF attendance < 75 THEN
+    PRINT "Warning"
+ELSE
+    PRINT "Attendance sufficient"
+END
+
+SET attendance TO 90
+
+IF attendance < 75 THEN
+    PRINT "Warning"
+ELSE
+    PRINT "Attendance sufficient"
+END

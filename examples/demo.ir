@@ -1,0 +1,5 @@
+t1 = 10 + 20
+marks = t1
+t2 = marks * 2
+total = t2
+PRINT total

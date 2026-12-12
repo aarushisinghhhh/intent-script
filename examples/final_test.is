@@ -1,0 +1,13 @@
+
+SET age TO 20
+SET result TO (10 + 20) * 3
+PRINT result
+
+IF age >= 18 THEN
+    PRINT "Adult"
+ELSE
+    PRINT "Minor"
+END
+
+SET average TO (80 + 90) / 2
+PRINT average

@@ -1,0 +1,3 @@
+SET marks TO 10 + 20
+SET total TO marks * 2
+PRINT total

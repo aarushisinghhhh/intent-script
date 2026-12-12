@@ -1,0 +1,16 @@
+age = 20
+t1 = 10 + 20
+t2 = t1 * 3
+result = t2
+PRINT result
+t3 = age >= 18
+IF_FALSE t3 GOTO L1
+PRINT 'Adult'
+GOTO L2
+LABEL L1
+PRINT 'Minor'
+LABEL L2
+t4 = 80 + 90
+t5 = t4 / 2
+average = t5
+PRINT average

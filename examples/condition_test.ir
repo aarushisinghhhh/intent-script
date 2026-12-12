@@ -1,0 +1,16 @@
+attendance = 70
+t1 = attendance < 75
+IF_FALSE t1 GOTO L1
+PRINT 'Warning'
+GOTO L2
+LABEL L1
+PRINT 'Attendance sufficient'
+LABEL L2
+attendance = 90
+t2 = attendance < 75
+IF_FALSE t2 GOTO L3
+PRINT 'Warning'
+GOTO L4
+LABEL L3
+PRINT 'Attendance sufficient'
+LABEL L4

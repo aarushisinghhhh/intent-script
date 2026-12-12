@@ -1,0 +1,19 @@
+{
+    "statements": [
+        {
+            "type": "SET",
+            "name": "marks",
+            "expression": {
+                "type": "literal",
+                "value": 90
+            }
+        },
+        {
+            "type": "PRINT",
+            "expression": {
+                "type": "variable",
+                "name": "marks"
+            }
+        }
+    ]
+}

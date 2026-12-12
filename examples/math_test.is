@@ -1,0 +1,12 @@
+
+SET a TO 2 + 3 * 4
+PRINT a
+
+SET b TO (2 + 3) * 4
+PRINT b
+
+SET c TO 20 / 5 + 2
+PRINT c
+
+SET d TO 20 - (5 + 3)
+PRINT d
